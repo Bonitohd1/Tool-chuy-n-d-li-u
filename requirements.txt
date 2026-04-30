@@ -1,0 +1,6 @@
+pandas
+openpyxl
+flask
+pdfplumber
+flask-cors
+python-dotenv
