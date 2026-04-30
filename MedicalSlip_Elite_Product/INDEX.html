@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Slip Elite - AI Số hóa Y tế</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1F4E78;
+            --secondary: #2e75b6;
+            --accent: #ff4b4b;
+            --bg: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            background: var(--bg);
+            color: #333;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            border-bottom: 4px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-bottom-color: var(--primary);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .card .icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section {
+            background: #fff;
+            padding: 80px 20px;
+            text-align: center;
+            border-radius: 40px;
+            margin: 40px 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--secondary);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="badge">Phiên bản PROVIP 2026</div>
+        <h1>Medical Slip Elite</h1>
+        <p>Hệ sinh thái AI trích xuất và quản trị dữ liệu y tế đa phương thức. Giải pháp tối ưu cho Bệnh viện, Nhà thuốc
+            và Kho vận Logistics.</p>
+        <a href="#" class="btn">Dùng thử Miễn phí ngay</a>
+    </section>
+
+    <div class="container">
+        <h2 style="text-align:center; font-size: 2.5rem;">6 Cấp độ Sức mạnh AI</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="icon">🚀</div>
+                <h3>Siêu Tốc Độ</h3>
+                <p>Xử lý hàng trăm phiếu lĩnh trong vài giây. Tự động tách trang, gộp dữ liệu không sai sót.</p>
+            </div>
+            <div class="card">
+                <div class="icon">👁️</div>
+                <h3>AI Vision OCR</h3>
+                <p>Công nghệ "mắt thần" đọc được cả những bản quét mờ, ảnh chụp điện thoại với độ chính xác 99.8%.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🤖</div>
+                <h3>Trợ Lý Ảo LLM</h3>
+                <p>Hỏi đáp trực tiếp với dữ liệu bằng ngôn ngữ tự nhiên. Không cần biết kỹ thuật vẫn có thể lấy báo cáo.
+                </p>
+            </div>
+            <div class="card">
+                <div class="icon">⚙️</div>
+                <h3>Tự Động Hóa</h3>
+                <p>Chế độ Watchdog: Phần mềm tự làm việc ngay khi phát hiện file mới trong thư mục.</p>
+            </div>
+            <div class="card">
+                <div class="icon">📉</div>
+                <h3>Phân Tích Thông Minh</h3>
+                <p>Báo cáo biểu đồ thời gian thực. Dự báo nhu cầu thuốc và vật tư tiêu hao trong tương lai.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🔒</div>
+                <h3>An Toàn Tuyệt Đối</h3>
+                <p>Tuân thủ Nghị định 30/2020/NĐ-CP. Dữ liệu lưu trữ nội bộ, bảo mật thông tin y tế 100%.</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="activation" class="container" style="background: #fff; border-radius: 40px; margin-top: 40px;">
+        <h2 style="text-align:center; font-size: 2.2rem; margin-bottom: 40px;">Kích hoạt Bản quyền trong 3 bước</h2>
+        <div class="grid" style="grid-template-columns: repeat(3, 1fr);">
+            <div style="text-align:center;">
+                <div
+                    style="font-size: 40px; background: var(--bg); width: 80px; height: 80px; line-height: 80px; border-radius: 50%; margin: 0 auto 20px; color: var(--primary); font-weight: bold;">
+                    1</div>
+                <h4>Lấy Mã Máy</h4>
+                <p style="font-size: 0.9rem; color: #666;">Mở ứng dụng, copy dãy số "Hardware ID" hiện trên màn hình.
+                </p>
+            </div>
+            <div style="text-align:center;">
+                <div
+                    style="font-size: 40px; background: var(--bg); width: 80px; height: 80px; line-height: 80px; border-radius: 50%; margin: 0 auto 20px; color: var(--primary); font-weight: bold;">
+                    2</div>
+                <h4>Gửi Cho Admin</h4>
+                <p style="font-size: 0.9rem; color: #666;">Gửi mã này qua Zalo/Email cho chúng tôi để nhận Key bản
+                    quyền.</p>
+            </div>
+            <div style="text-align:center;">
+                <div
+                    style="font-size: 40px; background: var(--bg); width: 80px; height: 80px; line-height: 80px; border-radius: 50%; margin: 0 auto 20px; color: var(--primary); font-weight: bold;">
+                    3</div>
+                <h4>Nhập Key & Dùng</h4>
+                <p style="font-size: 0.9rem; color: #666;">Dán Key nhận được vào ô kích hoạt. Bạn đã sở hữu bản quyền
+                    vĩnh viễn!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Bạn nhận được gì trong bộ cài đặt?</h2>
+        <div
+            style="text-align: left; max-width: 600px; margin: 30px auto; background: var(--bg); padding: 30px; border-radius: 20px;">
+            <ul style="list-style: none;">
+                <li style="margin-bottom: 10px;">📦 <b>Medical_Elite_App</b>: File chương trình chính.</li>
+                <li style="margin-bottom: 10px;">⚡ <b>setup.bat</b>: Cài đặt môi trường tự động (1-Click).</li>
+                <li style="margin-bottom: 10px;">📖 <b>Manual</b>: Hướng dẫn sử dụng & Quy trình vận hành.</li>
+                <li style="margin-bottom: 10px;">📑 <b>Sample_Data</b>: Các mẫu phiếu chuẩn để bạn thử nghiệm.</li>
+            </ul>
+        </div>
+        <a href="mailto:contact@medical-ai.vn" class="btn">Gửi Yêu Cầu Hợp Tác Ngay</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Medical Slip Elite - Giải pháp bởi Bách & Antigravity</p>
+    </footer>
+
+</body>
+
+</html>
