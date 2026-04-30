@@ -1,0 +1,22 @@
+# Cursor Rules for Tool-chuyen-du-lieu
+
+## Project Context
+- **Domain**: Medical PDF Data Extraction to Excel.
+- **Tech**: Python 3.10+, pandas, pdfplumber, Flask.
+- **Aesthetics**: "Modern Zen Tech" - Premium, minimal, high-end.
+
+## Agent Guidelines
+- Always refer to `CLAUDE.md` for technical standards.
+- Always refer to `AGENTS.md` for collaboration protocols.
+- Use **Vietnamese** for all user communication.
+- Use **English** for code comments and documentation.
+
+## Coding Standards
+- Snake_case for Python, camelCase for JS.
+- 100% accuracy in data extraction is the top priority.
+- Implement robust error handling for all file operations.
+
+## UI/UX Standards
+- High-contrast, sleek dark mode themes.
+- Smooth transitions and micro-interactions.
+- No generic colors; use professional palettes.
